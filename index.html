@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disney Cruise Line · The Maiden Voyage — Singapore 2025</title>
+    <meta name="description"
+        content="An immersive luxury voyage aboard the all-new Disney Adventure. Intimate 3 & 4-night cruises from Singapore where Disney, Marvel and Pixar legends come alive across seven enchanted realms.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Scroll progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ============================ HEADER ============================ -->
+    <header class="site-header" id="siteHeader">
+        <a href="#" class="brand"><img src="img/logo1.webp" alt="Disney Cruise Line"></a>
+        <div class="header-right">
+            <span class="header-meta">Singapore · Maiden Season 2025</span>
+            <button class="header-cta" onclick="show('popupk')">Enquire</button>
+        </div>
+    </header>
+
+    <!-- ============================= HERO ============================= -->
+    <section class="hero" id="hero">
+        <video autoplay muted loop playsinline poster="img/thamb.jpg">
+            <source src="img/banner.mp4" type="video/mp4">
+        </video>
+        <img src="img/banner.webp" class="hero-fallback" alt="" aria-hidden="true"
+            style="display:none">
+
+        <div class="hero-inner">
+            <span class="eyebrow">The Maiden Voyage — Singapore 2025</span>
+            <h1 class="display">
+                <span class="line"><span>Where Wonder</span></span>
+                <span class="line"><span>Sets <em>Sail</em></span></span>
+            </h1>
+            <p class="hero-sub">
+                Step aboard the all-new <strong style="font-weight:400">Disney Adventure</strong> — an intimate
+                3 &amp; 4-night escape where legendary storytelling meets the refinement of a private yacht at sea.
+            </p>
+            <div class="hero-actions">
+                <button class="btn-gold" onclick="show('popupk')">
+                    <span>Request a Private Consultation</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <a href="#manifesto" class="btn-ghost"><span class="dot"></span> Discover the Ship</a>
+            </div>
+        </div>
+
+        <div class="hero-foot">
+            <div class="hero-foot-left">Est. 2025 — A New Era at Sea</div>
+            <div class="scroll-cue"><span class="rail"></span><span>Scroll</span></div>
+            <div class="hero-foot-right">3 &amp; 4 Night Voyages</div>
+        </div>
+    </section>
+
+    <!-- ========================== MANIFESTO ========================== -->
+    <section class="section manifesto" id="manifesto">
+        <div class="wrap">
+            <img src="img/logo2.webp" class="wordmark reveal" alt="Disney Cruise Line">
+            <p class="statement reveal">The most magical place on earth has found a new home —
+                <em>upon the open sea.</em></p>
+            <p class="lede reveal">Disney Cruise Line brings its legendary artistry to Singapore aboard the brand-new
+                Disney Adventure. A voyage composed for families who expect the extraordinary — enchanting,
+                effortless, and unforgettable.</p>
+
+            <div class="marquee reveal">
+                <div class="marquee-track" id="marqueeTrack">
+                    <span>Enchantment</span><span>Indulgence</span><span>Discovery</span><span>Serenity</span><span>Adventure</span><span>Wonder</span>
+                    <span>Enchantment</span><span>Indulgence</span><span>Discovery</span><span>Serenity</span><span>Adventure</span><span>Wonder</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================ REALMS =========================== -->
+    <section class="section realms">
+        <div class="wrap">
+            <div class="realms-grid">
+                <div class="realms-visual reveal">
+                    <div class="frame"><img src="img/1.webp" alt="A whole new world of wonder aboard Disney Adventure"></div>
+                    <div class="badge"><div class="num">07</div><div class="lbl">Enchanted Realms</div></div>
+                </div>
+                <div class="realms-copy">
+                    <div class="section-head reveal" style="margin-bottom:24px">
+                        <span class="eyebrow">01 — The Ship</span>
+                        <h2 class="section-title" style="margin-top:22px">Seven Realms,<br>One <em>Extraordinary</em> Ship</h2>
+                    </div>
+                    <p class="lede reveal">Wander through seven imaginative worlds where your favourite Disney, Marvel and
+                        Pixar stories come alive — each one a destination in itself.</p>
+                    <ul class="realm-list reveal">
+                        <li><span class="rnum">i</span><span class="rname">Disney Imagination Garden</span><span class="rmeta">Grand Atrium</span></li>
+                        <li><span class="rnum">ii</span><span class="rname">Marvel Landing</span><span class="rmeta">Heroic Thrills</span></li>
+                        <li><span class="rnum">iii</span><span class="rname">San Fransokyo Street</span><span class="rmeta">Culinary Quarter</span></li>
+                        <li><span class="rnum">iv</span><span class="rname">Toy Story Place</span><span class="rmeta">Family Play</span></li>
+                        <li><span class="rnum">v</span><span class="rname">Town Square</span><span class="rmeta">Heart of the Ship</span></li>
+                        <li><span class="rnum">vi</span><span class="rname">Disney Discovery Reef</span><span class="rmeta">Aquatic Wonder</span></li>
+                        <li><span class="rnum">vii</span><span class="rname">Sail-Away Theatre</span><span class="rmeta">Live Spectacle</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================= EXPERIENCES ========================= -->
+    <section class="section experiences">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <span class="eyebrow">02 — Signature Experiences</span>
+                <h2 class="section-title" style="margin-top:22px">Unmissable Moments,<br><em>Masterfully</em> Crafted</h2>
+            </div>
+            <div class="exp-grid">
+                <article class="exp-card reveal">
+                    <span class="exp-num">i.</span>
+                    <h3>World-Class Entertainment</h3>
+                    <ul>
+                        <li>Beloved Disney stories unfold in spectacular live shows</li>
+                        <li>Meet your favourite Disney Characters in person</li>
+                        <li>Feel the pulse of "Avengers Assemble!"</li>
+                        <li>Premieres screened in luxurious theatres</li>
+                    </ul>
+                </article>
+                <article class="exp-card reveal">
+                    <span class="exp-num">ii.</span>
+                    <h3>Dining Dreams Are Made Of</h3>
+                    <ul>
+                        <li>Magical meals across exquisitely themed restaurants</li>
+                        <li>Asian-inspired cuisine and signature Disney treats</li>
+                        <li>Our celebrated rotational dining experience</li>
+                        <li>Menus crafted for every palate, young and refined</li>
+                    </ul>
+                </article>
+                <article class="exp-card reveal">
+                    <span class="exp-num">iii.</span>
+                    <h3>Splash Into Fun</h3>
+                    <ul>
+                        <li>Themed pools and playful water-play decks</li>
+                        <li>Exhilarating descents down our waterslides</li>
+                        <li>Sun-drenched leisure for the whole family</li>
+                        <li>Tranquil havens reserved for grown-ups</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================ YOUTH ============================ -->
+    <section class="section youth">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <span class="eyebrow">03 — For Young Voyagers</span>
+                <h2 class="section-title" style="margin-top:22px">Worlds Made <em>Just for Them</em></h2>
+            </div>
+            <div class="youth-grid">
+                <article class="youth-card reveal">
+                    <img src="img/oceaneer.webp" alt="Disney's Oceaneer Club">
+                    <div class="yc-body">
+                        <span class="yc-age">Ages 3 – 10</span>
+                        <h3>Oceaneer Club</h3>
+                        <p>An imaginarium of play where curiosity runs wonderfully wild.</p>
+                        <button class="yc-link" onclick="show('popupk')">Enquire</button>
+                    </div>
+                </article>
+                <article class="youth-card reveal">
+                    <img src="img/edge.webp" alt="Edge tween club">
+                    <div class="yc-body">
+                        <span class="yc-age">Ages 11 – 14</span>
+                        <h3>Edge</h3>
+                        <p>The coolest hideaway at sea, designed exclusively for tweens.</p>
+                        <button class="yc-link" onclick="show('popupk')">Enquire</button>
+                    </div>
+                </article>
+                <article class="youth-card reveal">
+                    <img src="img/vibe.webp" alt="Vibe teen retreat">
+                    <div class="yc-body">
+                        <span class="yc-age">Ages 14 – 17</span>
+                        <h3>Vibe</h3>
+                        <p>A sophisticated teen retreat, theirs and theirs alone.</p>
+                        <button class="yc-link" onclick="show('popupk')">Enquire</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================= INDULGENCES ========================= -->
+    <section class="section indulge">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <div>
+                    <span class="eyebrow">04 — Onboard Indulgences</span>
+                    <h2 class="section-title" style="margin-top:22px">The Art of <em>Doing Nothing</em></h2>
+                </div>
+                <div class="gallery-nav">
+                    <button id="galPrev" aria-label="Previous">←</button>
+                    <button id="galNext" aria-label="Next">→</button>
+                </div>
+            </div>
+        </div>
+        <div class="wrap">
+            <div class="gallery" id="gallery">
+                <article class="g-card">
+                    <img src="img/spa&salon.webp" alt="Spa and Salon">
+                    <div class="g-body"><span class="g-idx">01 / Wellness</span><h3>Spa &amp; Salon</h3><p>Restorative treatments, rejuvenating massages and expert grooming.</p></div>
+                </article>
+                <article class="g-card">
+                    <img src="img/10.webp" alt="Bars and Lounges">
+                    <div class="g-body"><span class="g-idx">02 / Social</span><h3>Bars &amp; Lounges</h3><p>Elegant lounges and spirited bars pouring craft cocktails and fine teas.</p></div>
+                </article>
+                <article class="g-card">
+                    <img src="img/liveEntertainment_.webp" alt="Live Entertainment">
+                    <div class="g-body"><span class="g-idx">03 / Culture</span><h3>Live Entertainment</h3><p>Virtuoso musicians and performers throughout your voyage.</p></div>
+                </article>
+                <article class="g-card">
+                    <img src="img/shops.webp" alt="Shops and Boutiques">
+                    <div class="g-body"><span class="g-idx">04 / Atelier</span><h3>Shops &amp; Boutiques</h3><p>Fine jewellery, luxury timepieces and curated Disney collections.</p></div>
+                </article>
+                <article class="g-card">
+                    <img src="img/fitness.webp" alt="Fitness Center">
+                    <div class="g-body"><span class="g-idx">05 / Vitality</span><h3>Fitness Center</h3><p>A fully equipped studio with sea views to keep you shipshape.</p></div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================= STATEROOMS ========================== -->
+    <section class="section staterooms">
+        <div class="wrap">
+            <div class="rooms-grid">
+                <div class="rooms-gallery reveal">
+                    <div class="slider-track">
+                        <img src="img/11.webp" alt="Stateroom view 1">
+                        <img src="img/12.webp" alt="Stateroom view 2">
+                        <img src="img/13.webp" alt="Stateroom view 3">
+                        <img src="img/14.webp" alt="Stateroom view 4">
+                    </div>
+                    <div class="indicators"></div>
+                </div>
+                <div class="rooms-copy">
+                    <div class="section-head reveal" style="margin-bottom:20px">
+                        <span class="eyebrow">05 — Your Sanctuary</span>
+                        <h2 class="section-title" style="margin-top:22px">Your Private <em>Home</em> at Sea</h2>
+                    </div>
+                    <p class="lede reveal">Retreat to staterooms where Disney artistry meets quiet comfort — thoughtfully
+                        designed for rest, restoration and a little everyday magic.</p>
+                    <ul class="room-tiers reveal">
+                        <li><span class="rt-mark">i</span><span class="rt-name">Interior Stateroom</span><span class="rt-tag">Cosy</span></li>
+                        <li><span class="rt-mark">ii</span><span class="rt-name">Ocean View</span><span class="rt-tag">Light-filled</span></li>
+                        <li><span class="rt-mark">iii</span><span class="rt-name">Verandah Stateroom</span><span class="rt-tag">Private Balcony</span></li>
+                        <li><span class="rt-mark">iv</span><span class="rt-name">Concierge Suite</span><span class="rt-tag">Ultra-Luxe</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================== CONCIERGE ========================== -->
+    <section class="section concierge">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <span class="eyebrow">06 — The Concierge Collection</span>
+                <h2 class="section-title" style="margin-top:22px">An <em>Elevated</em> Standard of Care</h2>
+            </div>
+            <div class="conc-grid">
+                <article class="conc-card reveal">
+                    <div class="ci-frame"><img src="img/exclusive.webp" alt="Exclusive Access"></div>
+                    <h3><span class="ci-num">01</span>Exclusive Access</h3>
+                    <p>A private lounge, spa and sundeck reserved for Concierge guests — with a dedicated fitness studio
+                        and refined settings to savour a quiet moment.</p>
+                </article>
+                <article class="conc-card reveal">
+                    <div class="ci-frame"><img src="img/Personalized.webp" alt="Personalized Service"></div>
+                    <h3><span class="ci-num">02</span>Personalised Service</h3>
+                    <p>An attentive Concierge team that anticipates your family's every preference — exceptional care,
+                        composed with grace.</p>
+                </article>
+                <article class="conc-card reveal">
+                    <div class="ci-frame"><img src="img/Convenience.webp" alt="Convenience"></div>
+                    <h3><span class="ci-num">03</span>Seamless Convenience</h3>
+                    <p>From reservations to celebrations, your Concierge orchestrates every detail — before you board and
+                        throughout your voyage.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================= RESERVATION ========================= -->
+    <section class="section reserve" id="reserve">
+        <div class="bg-band"><img src="img/ffff.webp" alt=""></div>
+        <div class="wrap">
+            <div class="reserve-grid">
+                <div class="reserve-copy">
+                    <span class="eyebrow reveal">07 — Begin Your Voyage</span>
+                    <h2 class="section-title reveal">Ready to Make <em>Magic</em> Together?</h2>
+                    <p class="lede reveal">Share a few details and your personal cruise consultant will craft an itinerary
+                        tailored to your family. Limited maiden-season staterooms remain.</p>
+                    <ul class="assurance reveal">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> A dedicated, no-obligation consultation</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Priority access to maiden-season voyages</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg> Bespoke planning for families &amp; celebrations</li>
+                    </ul>
+                </div>
+
+                <div class="reserve-card reveal">
+                    <div class="rc-head">
+                        <span class="t">Private Enquiry</span>
+                        <span class="badge">Concierge Desk</span>
+                    </div>
+                    <form action="sendmail.php" method="POST">
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="r-name">Name</label>
+                                <input id="r-name" type="text" name="name" placeholder="Your full name" required>
+                            </div>
+                            <div class="field">
+                                <label for="r-email">Email</label>
+                                <input id="r-email" type="email" name="email" placeholder="you@email.com" required>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="r-phone">Phone</label>
+                            <input id="r-phone" type="text" name="phone" placeholder="+91 00000 00000" required>
+                        </div>
+                        <div class="field">
+                            <label for="r-date">Preferred Sailing Date</label>
+                            <input id="r-date" type="date" name="date" required>
+                        </div>
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="r-adults">Adults</label>
+                                <input id="r-adults" type="number" name="adults" min="1" placeholder="2" required>
+                            </div>
+                            <div class="field">
+                                <label for="r-children">Children</label>
+                                <input id="r-children" type="number" name="children" min="0" placeholder="2" required>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label>Is your budget over 3 Lakh Rupees?</label>
+                            <div class="budget-toggle">
+                                <input type="radio" id="r-yes" name="budget" value="yes">
+                                <label for="r-yes">Yes</label>
+                                <input type="radio" id="r-no" name="budget" value="no">
+                                <label for="r-no">No</label>
+                            </div>
+                        </div>
+                        <button type="submit" name="bookService" class="btn-gold">
+                            <span>Book Your Adventure</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <p class="fineprint">Your details are kept private &amp; never shared.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================ FOOTER =========================== -->
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-top">
+                <div class="f-brand">
+                    <img src="img/logo2.webp" alt="Disney Cruise Line">
+                    <p>An immersive luxury voyage aboard the all-new Disney Adventure — sailing from Singapore, 2025.</p>
+                </div>
+                <div>
+                    <h5>Explore</h5>
+                    <ul>
+                        <li><a href="#manifesto">The Ship</a></li>
+                        <li><a href="#reserve">Staterooms</a></li>
+                        <li><a href="#reserve">Concierge</a></li>
+                        <li><a href="#reserve">Voyages</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5>Enquiries</h5>
+                    <ul>
+                        <li><a href="#reserve">Private Consultation</a></li>
+                        <li><a href="//wa.me/9819244743" target="_blank" rel="noopener">WhatsApp</a></li>
+                        <li><a href="#" onclick="show('popupk');return false;">Request a Callback</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2025 Voyage. All Rights Reserved.</span>
+                <span>Disney Cruise Line · Singapore Maiden Season</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================== WHATSAPP =========================== -->
+    <div class="whatsapp-button">
+        <a href="//wa.me/9819244743" class="float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.04c-.25.7-1.44 1.33-1.99 1.36-.51.03-1.15.21-3.68-.78-3.09-1.22-5.06-4.4-5.21-4.6-.15-.2-1.25-1.66-1.25-3.17 0-1.51.79-2.25 1.07-2.56.28-.31.61-.38.81-.38.2 0 .41 0 .58.01.19.01.44-.07.69.53.25.6.86 2.08.93 2.23.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.39-.45.53-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.36 1.46.3.15.47.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.71.81 2 .96.3.15.5.22.57.35.07.13.07.73-.18 1.43z"/></svg>
+        </a>
+    </div>
+
+    <!-- ====================== POPUP (kept for backend) ====================== -->
+    <section>
+        <div class="popupk" id="popupk">
+            <div class="popup-card">
+                <div class="popup-close">
+                    <span class="t">Private Enquiry</span>
+                    <a href="#" onclick="hide('popupk');return false;" aria-label="Close">
+                        <img src="img/cross.png" alt="Close">✕
+                    </a>
+                </div>
+                <form action="sendmail.php" method="POST">
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="p-name">Name</label>
+                            <input id="p-name" type="text" name="name" placeholder="Your full name" required>
+                        </div>
+                        <div class="field">
+                            <label for="p-email">Email</label>
+                            <input id="p-email" type="email" name="email" placeholder="you@email.com" required>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="p-phone">Phone</label>
+                        <input id="p-phone" type="text" name="phone" placeholder="+91 00000 00000" required>
+                    </div>
+                    <div class="field">
+                        <label for="p-date">Preferred Sailing Date</label>
+                        <input id="p-date" type="date" name="date" required>
+                    </div>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="p-adults">Adults</label>
+                            <input id="p-adults" type="number" name="adults" min="1" placeholder="2" required>
+                        </div>
+                        <div class="field">
+                            <label for="p-children">Children</label>
+                            <input id="p-children" type="number" name="children" min="0" placeholder="2" required>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label>Is your budget over 3 Lakh Rupees?</label>
+                        <div class="budget-toggle">
+                            <input type="radio" id="p-yes" name="budget" value="yes">
+                            <label for="p-yes">Yes</label>
+                            <input type="radio" id="p-no" name="budget" value="no">
+                            <label for="p-no">No</label>
+                        </div>
+                    </div>
+                    <button type="submit" name="bookService" class="btn-gold">
+                        <span>Book Your Adventure</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
